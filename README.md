@@ -8,7 +8,7 @@
 - [Features](#features)
 - [Visuals](#visuals)
 - [Technologies](#technologies)
-- [What I Learned](#what-i-learned)
+- [What We Learned](#what-we-learned)
 - [Setup and Installation](#setup-and-installation)
 - [Usage](#usage)
 - [Code Examples](#code-examples)
@@ -38,7 +38,7 @@
 
 
 ## Technologies
-Detail the technologies, languages, frameworks, and tools used in the project.
+<!--Detail the technologies, languages, frameworks, and tools used in the project.-->
 - GoDot
 - GDscript
 - Pixilart
